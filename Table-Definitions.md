@@ -1,2 +1,2 @@
-<img width="471" alt="table-definitions-1" src="https://github.com/user-attachments/assets/6d9cdf5c-54ce-46a3-aafe-3484496a24ac">
-<img width="471" alt="table-definitions-2" src="https://github.com/user-attachments/assets/ea253946-3b23-4a6a-999d-c41e6daf94fe">
+<img width="471" alt="table 1" src="https://github.com/user-attachments/assets/5f5391b8-ce6b-4d3d-a18f-028721634180">
+<img width="471" alt="table 2" src="https://github.com/user-attachments/assets/3a72b17a-5be4-4cdf-b302-12d14869be86">
