@@ -35,24 +35,24 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the homepage displaying recent Games.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Games
 
-### Create FauxTweets
+### Create Games
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new games.
+  * When I'm on the `/games/:gameId` page:
+    * I can write and submit either a new positive or negative review.
+      * So that I can share my thoughts with other users.
 
-### Viewing FauxTweets
+### Viewing Reviews
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent reviews.
+  * When I'm on the `/games/:gameId` page:
+    * I can view all of the posted reviews for that game.
+      * So that I can read and interact with the thoughts of other users.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
   * When I'm on the `/fauxtweets/:id` page:
