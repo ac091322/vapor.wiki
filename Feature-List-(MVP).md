@@ -51,6 +51,6 @@ Vapor, a Steam clone, is a website for users to upload their Games, purchase oth
 
 * Users can search for Games by Game title or Game Category.
 * A Points Shop where Users can use points to purchase items that will improve their User profile pages. Points are obtained by purchasing Games. Users would get 100 points for every $1.00 they spend.
-* Users will be able to leave Reviews on other Users' Reviews.
+* Users can go into another User's Review and leave leave their Reviews.
 * Friends feature where Users can add each other as friends.
 * Live chat feature where Users can chat with online friends and leave messages for offline friends.
