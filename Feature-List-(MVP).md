@@ -41,7 +41,9 @@ Vapor, a Steam clone, is a website for users to upload their Games, purchase oth
 ## 6. Categories
 
 * All users can search by category to find Games.
+* Games can belong to multiple Categories.
 * All logged in users can add category tags to their Games.
+* Category tags will act as a link to the Category listing page.
 
 
 ## 7. Bonus Features
