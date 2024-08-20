@@ -10,4 +10,4 @@
 
 # User Profile Page
 
-![user-profile](https://github.com/user-attachments/assets/ba7fcd2b-c43c-4ed5-a457-42e9d6e60fb5)
+![user-profile](https://github.com/user-attachments/assets/3af0e1fd-751b-449e-9d48-c5177ab4a260)
