@@ -41,14 +41,49 @@
     * I can log out of my account and be redirected to the homepage displaying recent Games.
       * So that I can easily log out to keep my information secure.
 
+
+## Games
+
+### Create Games
+
+* As a logged in User, I want to be able to post new Games for other Users to purchase.
+  * When I'm on the `/user/games/` page:
+    * I can create and submit a new Game that will show up on the homepage.
+      * So that other Users can view, purchase, and leave a review for.
+
+
+### Viewing Games
+
+* As a logged in _or_ logged out User, I want to be able to view all Games that other Users have created and are available for purchase.
+  * When I'm on the `/games` page:
+    * I can view all of the posted Games by all Users.
+      * So that I can purchase and leave a review for those Games.
+
+
+### Updating Games
+
+* As a logged in User, I want to be able to edit the Games that I have created by clicking an Edit button associated with the Game on my manage games page found on my user profile page.
+  * When I'm on the `/user/games` page:
+    * I can click "Edit" to make permanent changes to Games I have posted.
+      * So that I can fix any errors I make in my Games.
+
+
+### Deleting Games
+
+* As a logged in User, I want to be able to delete my Games by clicking a Delete button associated with the Game on my manage games page found on my user profile page.
+  * When I'm on the `/user/games` page:
+    * I can click "Delete" to permanently delete a Game I have posted.
+      * So that when I realize that a Game wasn't suitable or ready to be publicly viewed and purchased, I can easily remove it.
+
+
 ## Reviews
 
 ### Create Reviews
 
-* As a logged in user, I want to be able to post new Reviews for the Games that I have purchased.
+* As a logged in User, I want to be able to post new Reviews for the Games that I have purchased.
   * When I'm on the `/games/:gameId` page:
     * I can write and submit either a new positive or negative Review.
-      * So that I can share my thoughts with other users.
+      * So that I can share my thoughts with other Users.
 
 
 ### Viewing Reviews
@@ -61,8 +96,8 @@
 
 ### Updating Reviews
 
-* As a logged in User, I want to be able to edit my Reviews by clicking an Edit button associated with the Reviews anywhere that Review appears.
-  * When I'm on the `/games/:gameId/:reviewId` or `/users/profile/reviews/:reviewId` pages:
+* As a logged in User, I want to be able to edit my Reviews by clicking an Edit button associated with the Review anywhere that Review appears.
+  * When I'm on the `/games/:gameId/:reviewId` or `/user/profile/reviews/:reviewId` pages:
     * I can click "Edit" to make permanent changes to Reviews I have posted.
       * So that I can fix any errors I make in my Reviews.
 
