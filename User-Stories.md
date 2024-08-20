@@ -4,7 +4,7 @@
 ## Users
 
 
-### Sign Up
+### Signing Up
 
 * As an unregistered and unauthorized User, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
@@ -16,7 +16,7 @@
     * So that I can try again without needing to refill forms I entered valid data into.
 
 
-### Log in
+### Logging In
 
 * As a registered and unauthorized User, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
@@ -34,7 +34,7 @@
     * I can click on a Demo User button to log me in and allow me access as a normal User.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-### Log Out
+### Loging Out
 
 * As a logged in User, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
@@ -44,7 +44,7 @@
 
 ## Games
 
-### Create Games
+### Creating Games
 
 * As a logged in User, I want to be able to post new Games for other Users to purchase.
   * When I'm on the `/user/games/` page:
@@ -78,7 +78,7 @@
 
 ## Reviews
 
-### Create Reviews
+### Creating Reviews
 
 * As a logged in User, I want to be able to post new Reviews for the Games that I have purchased.
   * When I'm on the `/games/:gameId` page:
