@@ -35,7 +35,7 @@ Vapor, a Steam clone, is a website for users to upload their Games, purchase oth
 * Logged in Users scan view all Games added to their Shopping Carts.
 * Logged in Users can add Games to their Shopping Carts.
 * Logged in Users can remove Games from their Shopping Carts.
-* Logged in Users can preform a "transaction" to complete their purchase. Purchased Games will show up on the User's profile page.
+* Logged in Users can preform a "transaction" to complete their purchases. Purchased Games will show up on the User's profile page.
 
 
 ## 6. Categories
